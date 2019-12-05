@@ -1,0 +1,6 @@
+
+
+
+public class ColorNode: Node {
+   
+}
